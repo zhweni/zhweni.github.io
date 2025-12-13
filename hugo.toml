@@ -1,0 +1,13 @@
+baseURL = "https://zhweni.github.io/"
+languageCode = "en-us"
+title = "Wen Zhang"
+theme = "hugotex"
+
+# Optional but nice: force light theme for a clean academic look
+[params]
+  defaultTheme = "light"
+  disableThemeToggle = true
+
+[markup.goldmark.renderer]
+unsafe = true
+

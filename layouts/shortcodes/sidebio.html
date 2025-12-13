@@ -1,0 +1,9 @@
+<div style="display:flex; flex-direction: row-reverse; gap:24px; align-items:flex-start; flex-wrap:wrap; margin: 1.2rem 0;">
+  <div style="flex:0 0 auto;">
+    <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}"
+         style="width: {{ .Get "width" | default "180px" }}; height:auto; display:block;">
+  </div>
+  <div style="flex:1 1 320px; min-width: 280px;">
+    {{ .Inner | markdownify }}
+  </div>
+</div>

@@ -1,0 +1,25 @@
+:root {
+  /* Page + cards */
+  --theme: #fbf4d9;     /* overall page background: notebook paper */
+  --entry: #fffdf5;     /* card/content background */
+  --border: #e2ddc6;    /* subtle borders, lines */
+
+  /* Text */
+  --content: #111827;          /* main body text */
+  --content-secondary: #4b5563;/* secondary text */
+
+  /* Accent / links */
+  --primary: #145a6b;          /* main accent (links, buttons) */
+  --primary-variant: #0f4350;  /* hover / active */
+  --link: #145a6b;
+  --link-hover: #0f4350;
+
+  /* Code blocks / inline code */
+  --code-bg: #f3edd5;
+  --code-text: #111827;
+
+  /* Tables etc. */
+  --table-border: #e2ddc6;
+  --table-bg: #fffdf5;
+}
+
