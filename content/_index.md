@@ -2,17 +2,27 @@
 title: "Wen Zhang"
 ---
 
-Hi! I am a PhD student at Imperial College London.
-My supervisor is [Professor Pierre-Francois Rodriguez](https://www.ma.imperial.ac.uk/~prodrigu/).
-My research is on probability.
-Check out my recent paper here.
+Welcome to my homepage :)
+## A bit about me
 
-Prior to my PhD, I studied math in Melbourne and Cambridge (part III).
+{{< sidebio src="/images/profile.jpg" alt="Wen Zhang" width="200px" >}}
+I am currently a PhD student at Imperial College London, under the supervision of [Pierre-François Rodriguez](https://www.ma.imperial.ac.uk/~prodrigu/). I like working with probability theory and statistical physics models.
 
-I have a lot of fun doing math!
-
-![Wen Zhang](/images/profile_picture.jpg)
+Prior to the PhD, I completed the Master of Advanced Study (Part III) at the University of Cambridge and got my bachelor’s degree from the University of Melbourne. Here's a short [CV](/files/cv.pdf).
 
 
-Here are my new papers
+{{< /sidebio >}}
 
+
+## Preprints
+
+- **Anomalous scaling law for the two-dimensional Gaussian free field** [arXiv](https://arxiv.org/abs/2512.10933) <br>
+        with P.-F. Rodriguez 
+        
+
+- **On cable-graph percolation between dimensions 2 and 3** [arXiv](https://arxiv.org/abs/2512.05947)<br>
+  with P.-F. Rodriguez 
+
+## Contact
+
+- Email: `kz2623 at ic dot ac dot uk`
