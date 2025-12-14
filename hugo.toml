@@ -7,7 +7,7 @@ theme = "hugotex"
 [params]
   defaultTheme = "light"
   disableThemeToggle = true
-  description = "PhD student in Pure Mathematics at Imperial College London. Probability theory. Math."
+  description = "PhD student in Pure Mathematics at Imperial College London. Probability theory. Math. Wen Zhang."
 
 [markup.goldmark.renderer]
 unsafe = true
