@@ -6,7 +6,7 @@ Welcome to my homepage :)
 ## A bit about me
 
 {{< sidebio src="/images/profile.jpg" alt="Wen Zhang" width="200px" >}}
-I am currently a PhD student at Imperial College London, under the supervision of [Pierre-François Rodriguez](https://www.ma.imperial.ac.uk/~prodrigu/). I like working with probability theory and statistical physics models.
+I am currently a PhD student in pure mathematics at Imperial College London, under the supervision of [Pierre-François Rodriguez](https://www.ma.imperial.ac.uk/~prodrigu/). I like working with probability theory and statistical physics models.
 
 Prior to the PhD, I completed the Master of Advanced Study (Part III) at the University of Cambridge and got my bachelor’s degree from the University of Melbourne. Here's a short [CV](/files/cv.pdf).
 
