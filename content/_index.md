@@ -14,6 +14,8 @@ Prior to the PhD, I completed the Master of Advanced Study (Part III) at the Uni
 
 
 ## Preprints
+- **On the one-arm probability for the metric graph Gaussian free field in high dimensions** [arXiv](https://arxiv.org/abs/2611.05357) <br>
+    with P.-F. Rodriguez and J. Shi
 
 - **Anomalous scaling law for the two-dimensional Gaussian free field** [arXiv](https://arxiv.org/abs/2512.10933) <br>
         with P.-F. Rodriguez 
