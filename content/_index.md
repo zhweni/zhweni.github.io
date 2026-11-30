@@ -14,6 +14,10 @@ Prior to the PhD, I completed the Master of Advanced Study (Part III) at the Uni
 
 
 ## Preprints
+- **The fate of universal tightness for critical Gaussian free field clusters**
+[arXiv](https://arxiv.org/abs/2611.37885)
+
+
 - **On the one-arm probability for the metric graph Gaussian free field in high dimensions** [arXiv](https://arxiv.org/abs/2611.05357) <br>
     with P.-F. Rodriguez and J. Shi
 
